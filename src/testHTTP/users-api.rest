@@ -1,0 +1,24 @@
+#all Users
+GET http://localhost:3002/users
+
+### Create test a new user
+POST http://localhost:3002/users
+Content-Type: application/json
+
+{
+    "username": "Charlie",
+    "email": "Charlie@example.com",
+    "password": "pass123"
+}
+
+### Update a user
+PUT http://localhost:3002/users/1
+Content-Type: application/json
+
+{
+    "username": "Phongphon1",
+    "email": "phongphon1.js@examole.com",
+    "password": "pass123"
+}
+
+
